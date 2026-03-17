@@ -1,0 +1,39 @@
+Como abrir la bóveda paso a paso:
+
+Paso 1: Accionar A y no accionar B. Energía principal esta encendida mientras que B no este accionado no emitirá la alarma.
+Paso 2: Accionar B. La energía esta encendida y ahora B emitirá su alarma. (A encendido + B encendido = alarma)
+Paso 3: Accionar C. Esto hará que la alarma de B ocasionada por el flujo de energía de A ya no emita mas sonido. (Como A ya estaba encendido C apaga la alarma de B)
+Paso 4: Empujar la puerta tras completar los anteriores pasos. (Resultado: Se cumple las tres condiciones De A,B,C)
+
+Desactivación del sistema:
+
+Paso 1: Resolver los paréntesis internos
+
+- Primera parte: 15 MOD 4
+- Segunda parte: 10 * 2 es 20.
+- Tercera parte: 8 / 4 es 2.
+
+La expresión ahora es:
+
+Not (3 + 2 == 5) or (20 > 15 and not (2 <= 1) )
+
+Paso 2: Resolver la sumas
+
+3 + 2 == 5 => 5 == 5 es verdadero 
+20 > 15 es verdadero
+2 <= 1 es falso
+
+La expresión ahora es: Not (true) or (true and not(false))
+
+Paso 3: Aplicar los operadores Not 
+
+Not (true) se convierte en False.
+Not (false) se convierte en True.
+
+La expresión final es False or true
+
+Paso 5: Resultado final
+
+Contraseña: verdadero (True)
+
+

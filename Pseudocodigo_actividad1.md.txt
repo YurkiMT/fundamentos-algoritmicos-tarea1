@@ -1,0 +1,19 @@
+Pseudocodigo Cajero simple
+
+Definir variables iniciales:
+
+1. Introducir tarjeta del mismo cajero
+2. Detectar tarjeta de crédito
+3. Introducir variables iniciales, definir saldo de cuenta, montón a retirar, como real, definir pin de ingreso, pin correcto como entero
+4. Saldo de cuenta igual: 300,000 pin correcto: 4321
+
+Proceso de identificación:
+
+1. Escribir “Bienvenido a su cuenta bancaria” Porfavor ingrese el pin; Leer pin registrado
+2. Pin ingresado erróneamente, Escribir “Pin incorrecto, acceso denegado”
+3. Pin ingresado correctamente,  Escribir “Pin correcto su saldo es:” Saldo de la cuenta
+4. Escribir “Ingrese cantidad a retirar” Leer montor a retirar de 300,000
+5. Validcion de fondos: si retirar 20,000 de 300,000, Escribir “Retiro con éxito, que tenga buen día”. Entrega de billetes
+6. Retiro exitosamente escribir “ Su nuevo saldo es:”. Saldo de la cuenta 
+7. Saldo insuficiente. Escribir “ Erro: Fondos insuficientes.” 
+8. Escribir al final del retiro de dinero “Gracias por usar nuestros servicios”
